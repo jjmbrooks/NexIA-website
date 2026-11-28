@@ -55,4 +55,4 @@ prueba con clientes y cifras ya publicadas en los casos, Jhonatan visible en
 el hero, reels de Facebook como fachadas que solo cargan al tocar (antes se
 cargaba el SDK completo y los `fb-post` de reels respondían 400), formulario
 que acepta WhatsApp o correo, objetivos táctiles de 44 px y texto mínimo de
-14 px. Los textos marcados `[PENDIENTE — Brooks: …]` esperan contenido real.
+14 px.

@@ -46,3 +46,13 @@ de NexIA, puesto el 2026-11-24).
 - `app.js` — diccionario ES/EN, toggles, formularios → WhatsApp
 - `logo/` — logo horizontal e isotipo (color y negativo)
 - `favicon.svg` — isotipo
+
+## v2 premium (rama `v2-premium`, 2026-11-28)
+
+Rediseño fino sobre el mismo mundo «El chinchorro» (misma paleta y estilo):
+fuentes alojadas en el sitio, OG/canonical/robots/sitemap/manifest, banda de
+prueba con clientes y cifras ya publicadas en los casos, Jhonatan visible en
+el hero, reels de Facebook como fachadas que solo cargan al tocar (antes se
+cargaba el SDK completo y los `fb-post` de reels respondían 400), formulario
+que acepta WhatsApp o correo, objetivos táctiles de 44 px y texto mínimo de
+14 px. Los textos marcados `[PENDIENTE — Brooks: …]` esperan contenido real.

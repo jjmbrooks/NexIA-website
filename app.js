@@ -8,6 +8,22 @@ var WA_NUMBER = "525658141504"; /* WhatsApp de NexIA: 56 5814 1504 */
 
 var STRINGS = {
   es: {
+    "hero.eyebrow": "Marketing con video · Automatización con IA · Costa Grande",
+    "hero.person": "Ingeniero en sistemas · contenido para hoteles de la costa desde 2015",
+    "band.label": "Trabajo para hoteles de la costa",
+    "band.s1t": "haciendo contenido para negocios de la costa",
+    "band.s1v": "Desde 2015",
+    "band.s2t": "vistas orgánicas en 5 reels",
+    "band.s2v": "70 mil",
+    "band.s3t": "personas alcanzadas con menos de $1,000 MXN",
+    "band.s3v": "+18 mil",
+    "proof.fbLink": "Ver en Facebook",
+    "proof.consent": "Los videos se cargan desde Facebook solo cuando tocas reproducir.",
+    "faq.q3": "¿Qué incluye la revisión gratuita?",
+    "faq.q4": "¿Cuánto tarda un proyecto?",
+    "faq.q5": "¿Desde cuánto cuesta?",
+    "a11y.skip": "Saltar al contenido",
+    "forms.contactErr": "Escribe un WhatsApp de 10 dígitos o un correo válido.",
     "meta.title": "NexIA — Clientes que llegan. Horas que regresan.",
     "meta.description": "NexIA ayuda a negocios de Zihuatanejo, La Unión y Lázaro Cárdenas a conseguir más clientes y a recuperar las horas que se pierden en lo repetitivo.",
     "nav.changes": "Lo que cambia",
@@ -22,7 +38,7 @@ var STRINGS = {
     "hero.title": "Clientes que llegan. Horas que regresan.",
     "hero.sub": "Tu negocio no necesita más publicaciones: necesita gente entrando por la puerta y menos horas perdidas en lo que se repite todos los días.",
     "hero.cta": "Cuéntanos tu caso",
-    "hero.secondary": "Ver cómo funciona",
+    "hero.secondary": "Ver casos reales",
     "hero.card1t": "Más clientes entrando",
     "hero.card1d": "Que te vean, te encuentren y se detengan.",
     "hero.card2t": "Menos horas perdidas",
@@ -77,18 +93,18 @@ var STRINGS = {
     "proof.c1d": "Un hotel que necesitaba que lo descubrieran antes de reservar. Primero, el lugar como paraíso: con dron, un desconocido entiende el hotel en un solo plano — la órbita entre playa y cerros, el recorrido bungalow → alberca → playa que responde qué tan cerca está todo, y dormir en un bungalow de palma frente al mar como promesa central. Después, la gente del lugar: una huésped real y el barman JJ con nombre propio, y ahí la reacción se duplicó y se volvió conversación.",
     "proof.c1n": "Con una página de 2,767 seguidores, los 5 reels sumaron casi 70 mil vistas orgánicas. El reel de 11 mil se convirtió en el anuncio de leads de marzo de 2025 ($498.44 MXN, 6,139 personas alcanzadas) y la campaña de abril alcanzó a 11,880 personas con la promo del 20%; juntas, más de 18 mil personas con $993.34 MXN. Cuántos mensajes y reservas resultaron está pendiente de confirmar con el hotel.",
     "proof.c1proofTitle": "Mira los videos",
-    "proof.c1r1": "El alcance: el bungalow frente al mar, la promesa más descubrible.",
-    "proof.c1r2": "El corazón: una huésped real y JJ preparando la sangría.",
-    "proof.c1r3": "La prueba de pago: el creativo del anuncio de leads de marzo.",
-    "proof.c1r4": "El cariño: la mayor proporción de «me encanta» del grupo.",
-    "proof.c1r5": "La lección honesta: repetir la fórmula sin novedad agotó el alcance.",
+    "proof.c1r1": "El bungalow frente al mar: el reel con más alcance.",
+    "proof.c1r2": "Una huésped real y JJ preparando la sangría.",
+    "proof.c1r3": "El reel que se volvió anuncio de leads en marzo.",
+    "proof.c1r4": "El reel con más «me encanta» del grupo.",
+    "proof.c1r5": "Lo que aprendimos: repetir la fórmula sin novedad agota el alcance.",
     "proof.c2place": "Resort privado · Troncones",
     "proof.c2t": "Tronco Bay Inn",
     "proof.c2d": "Propuesta mensual de marketing digital para el hotel: 2 videos largos, 4 videos cortos, 10 imágenes con diseño, 12 historias y 2 sesiones de foto y video con dron, cámara réflex, cámara de acción, cámara 360, estabilizador, luces LED y micrófonos de solapa.",
     "proof.c2n": "La página del hotel tiene 13,276 seguidores. Su reel más visto reciente suma 6,602 vistas; el periodo anterior acumuló 1.2 millones de vistas en la página, sin que Facebook permita atribuirlas a un video concreto.",
     "proof.c3place": "Hotel · Zihuatanejo",
     "proof.c3t": "Catalina Beach Resort",
-    "proof.c3d": "Videos y reels para el hotel entre 2022 y 2023: masters de dron (mayo de 2023), recorridos en GoPro al atardecer (julio de 2023) y campañas de octubre a diciembre de 2023, entre ellas un reel de la alberca (Night Pass) y un reel con eslogan (noviembre de 2023). El material de trabajo quedó en la laptop: 11 tomas reales y 12 carpetas de campaña.",
+    "proof.c3d": "Videos y reels para el hotel entre 2022 y 2023: masters de dron (mayo de 2023), recorridos en GoPro al atardecer (julio de 2023) y campañas de octubre a diciembre de 2023, entre ellas un reel de la alberca (Night Pass) y un reel con eslogan (noviembre de 2023).",
     "proof.c3n": "Las vistas por video están pendientes de confirmar.",
     "proof.note": "Cada caso se publica con material y cifras verificadas. Los próximos se suman cuando estén listos.",
     "about.title": "Quién te responde",
@@ -111,7 +127,7 @@ var STRINGS = {
     "forms.title": "Empecemos por tu caso",
     "forms.intro": "Dos formas de empezar, las dos cortas a propósito. Al enviar, se abrirá WhatsApp con tu mensaje ya listo.",
     "forms.caseTitle": "Cuéntanos tu caso",
-    "forms.casePurpose": "El formulario principal: recoge lo mínimo para poder responderte con una propuesta, no con preguntas.",
+    "forms.casePurpose": "Cuéntanos en dos minutos qué te frena. Te respondemos con una propuesta, no con más preguntas.",
     "forms.fName": "Tu nombre",
     "forms.fBiz": "Tu negocio",
     "forms.fContact": "WhatsApp o correo",
@@ -126,7 +142,7 @@ var STRINGS = {
     "forms.fMore": "Cuéntanos más (opcional)",
     "forms.caseBtn": "Enviar mi caso",
     "forms.revTitle": "Revisión gratuita de tu presencia",
-    "forms.revPurpose": "El formulario corto para el primer contacto: pide poco porque todavía no hay confianza. Sin compromiso y sin precio escondido.",
+    "forms.revPurpose": "Revisamos tu página de Facebook o Instagram y te decimos qué mejorar. Sin compromiso y sin costo.",
     "forms.fBizName": "Nombre del negocio",
     "forms.fCity": "Ciudad",
     "forms.fPage": "Tu página de Facebook o Instagram",
@@ -135,7 +151,7 @@ var STRINGS = {
     "forms.cityOther": "Otra",
     "forms.phName": "María Fernanda",
     "forms.phBiz": "Restaurante La Brisa",
-    "forms.phContact": "755 000 0000",
+    "forms.phContact": "755 000 0000 o tu@correo.com",
     "forms.phMore": "Ej.: contesto los mismos mensajes hasta en domingo…",
     "forms.confirmText": "Se abrió WhatsApp con tu mensaje ya listo. Si no se abrió, ",
     "forms.confirmLink": "toca aquí para intentarlo de nuevo",
@@ -156,6 +172,22 @@ var STRINGS = {
     "wa.noPage": "no tengo página todavía"
   },
   en: {
+    "hero.eyebrow": "Video marketing · AI automation · Costa Grande",
+    "hero.person": "Systems engineer · content for coastal hotels since 2015",
+    "band.label": "Work for coastal hotels",
+    "band.s1t": "making content for coastal businesses",
+    "band.s1v": "Since 2015",
+    "band.s2t": "organic views across 5 reels",
+    "band.s2v": "70K",
+    "band.s3t": "people reached with under $1,000 MXN",
+    "band.s3v": "18K+",
+    "proof.fbLink": "Watch on Facebook",
+    "proof.consent": "Videos load from Facebook only when you tap play.",
+    "faq.q3": "What does the free review include?",
+    "faq.q4": "How long does a project take?",
+    "faq.q5": "What's the starting price?",
+    "a11y.skip": "Skip to content",
+    "forms.contactErr": "Enter a 10-digit WhatsApp number or a valid email.",
     "meta.title": "NexIA — Clients walking in. Hours coming back.",
     "meta.description": "NexIA helps businesses in Zihuatanejo, La Unión and Lázaro Cárdenas get more clients and win back the hours lost on repetitive work.",
     "nav.changes": "What changes",
@@ -170,7 +202,7 @@ var STRINGS = {
     "hero.title": "Clients walking in. Hours coming back.",
     "hero.sub": "Your business doesn't need more posts — it needs people walking through the door and fewer hours lost on what repeats every day.",
     "hero.cta": "Tell us your case",
-    "hero.secondary": "See how it works",
+    "hero.secondary": "See real cases",
     "hero.card1t": "More clients walking in",
     "hero.card1d": "Get seen, get found, get them to stop.",
     "hero.card2t": "Fewer hours wasted",
@@ -225,18 +257,18 @@ var STRINGS = {
     "proof.c1d": "A hotel that needed to be discovered before it could be booked. First, the place as paradise: by drone, a stranger understands the hotel in a single shot — the orbit between beach and hills, the bungalow → pool → beach run that answers how close everything is, and sleeping in a palm bungalow by the sea as the central promise. Then, the people of the place: a real guest and the bartender JJ, with a name of his own — and there the reaction doubled and became conversation.",
     "proof.c1n": "With a page of 2,767 followers, the 5 reels added up to almost 70 thousand organic views. The 11-thousand-view reel became the March 2025 leads ad ($498.44 MXN, 6,139 people reached), and the April campaign reached 11,880 people with the 20% promo; together, more than 18 thousand people with $993.34 MXN. How many messages and bookings resulted is still to be confirmed with the hotel.",
     "proof.c1proofTitle": "Watch the videos",
-    "proof.c1r1": "The reach: the bungalow by the sea, the most discoverable promise.",
-    "proof.c1r2": "The heart: a real guest and JJ making the sangria.",
-    "proof.c1r3": "The paid proof: the creative of the March leads ad.",
-    "proof.c1r4": "The affection: the highest «love» share in the group.",
-    "proof.c1r5": "The honest lesson: repeating the formula with nothing new wore out the reach.",
+    "proof.c1r1": "The bungalow by the sea: the reel with the most reach.",
+    "proof.c1r2": "A real guest and JJ making the sangria.",
+    "proof.c1r3": "The reel that became the March leads ad.",
+    "proof.c1r4": "The reel with the most «love» reactions in the group.",
+    "proof.c1r5": "What we learned: repeating the formula with nothing new wears out the reach.",
     "proof.c2place": "Private resort · Troncones",
     "proof.c2t": "Tronco Bay Inn",
     "proof.c2d": "Monthly digital marketing proposal for the hotel: 2 long videos, 4 short videos, 10 designed images, 12 stories and 2 photo and video sessions with a drone, reflex camera, action camera, 360 camera, stabiliser, LED lights and lapel microphones.",
     "proof.c2n": "The hotel's page has 13,276 followers. Its most-viewed recent reel has 6,602 views; the previous period brought 1.2 million views to the page, though Facebook won't attribute them to a single video.",
     "proof.c3place": "Hotel · Zihuatanejo",
     "proof.c3t": "Catalina Beach Resort",
-    "proof.c3d": "Videos and reels for the hotel between 2022 and 2023: drone masters (May 2023), GoPro walkthroughs at sunset (July 2023) and campaigns from October to December 2023, including a pool reel (Night Pass) and a slogan reel (November 2023). The working material sits on the laptop: 11 real takes and 12 campaign folders.",
+    "proof.c3d": "Videos and reels for the hotel between 2022 and 2023: drone masters (May 2023), GoPro walkthroughs at sunset (July 2023) and campaigns from October to December 2023, including a pool reel (Night Pass) and a slogan reel (November 2023).",
     "proof.c3n": "Per-video views are still to be confirmed.",
     "proof.note": "Each case is published with verified material and figures. More will follow as they're ready.",
     "about.title": "Who answers you",
@@ -259,7 +291,7 @@ var STRINGS = {
     "forms.title": "Let's start with your case",
     "forms.intro": "Two ways to start, both short on purpose. When you send it, WhatsApp will open with your message ready.",
     "forms.caseTitle": "Tell us your case",
-    "forms.casePurpose": "The main form: it collects the minimum so we can reply with a proposal, not with questions.",
+    "forms.casePurpose": "Tell us in two minutes what's holding you back. We'll reply with a proposal, not more questions.",
     "forms.fName": "Your name",
     "forms.fBiz": "Your business",
     "forms.fContact": "WhatsApp or email",
@@ -274,7 +306,7 @@ var STRINGS = {
     "forms.fMore": "Tell us more (optional)",
     "forms.caseBtn": "Send my case",
     "forms.revTitle": "Free review of your presence",
-    "forms.revPurpose": "The short form for a first contact: it asks for little because there's no trust yet. No commitment, no hidden price.",
+    "forms.revPurpose": "We review your Facebook or Instagram page and tell you what to improve. No commitment, no cost.",
     "forms.fBizName": "Business name",
     "forms.fCity": "City",
     "forms.fPage": "Your Facebook or Instagram page",
@@ -283,7 +315,7 @@ var STRINGS = {
     "forms.cityOther": "Other",
     "forms.phName": "María Fernanda",
     "forms.phBiz": "Restaurante La Brisa",
-    "forms.phContact": "755 000 0000",
+    "forms.phContact": "755 000 0000 or you@email.com",
     "forms.phMore": "E.g.: I answer the same messages even on Sundays…",
     "forms.confirmText": "WhatsApp opened with your message ready. If it didn't open, ",
     "forms.confirmLink": "tap here to try again",
@@ -457,9 +489,20 @@ function init() {
   }
 
   var caso = document.getElementById("caso");
+  var contacto = caso ? caso.elements.contacto : null;
+  function validContact() {
+    if (!contacto) return true;
+    var v = contacto.value.trim();
+    var digits = v.replace(/\D/g, "");
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) || (/^[0-9+()\-\s]+$/.test(v) && digits.length >= 10 && digits.length <= 13);
+    contacto.setCustomValidity(ok || !v ? "" : t("forms.contactErr"));
+    return ok;
+  }
+  if (contacto) contacto.addEventListener("input", validContact);
   if (caso) {
     caso.addEventListener("submit", function (e) {
       e.preventDefault();
+      validContact();
       if (!caso.checkValidity()) { caso.reportValidity(); return; }
       var f = caso.elements;
       var mas = (f.mas.value || "").trim();
@@ -499,9 +542,10 @@ function init() {
      o en el cierre: se esconde mientras esas secciones están en pantalla. */
   var stickyBar = document.querySelector(".sticky-bar");
   if (stickyBar && "IntersectionObserver" in window) {
+    var visible = new Set();
     var hideSticky = function (entries) {
-      var inForms = entries.some(function (en) { return en.isIntersecting; });
-      document.body.classList.toggle("hide-sticky", inForms);
+      entries.forEach(function (en) { if (en.isIntersecting) visible.add(en.target); else visible.delete(en.target); });
+      document.body.classList.toggle("hide-sticky", visible.size > 0);
     };
     var obs = new IntersectionObserver(hideSticky, { threshold: 0.05 });
     var formsSection = document.getElementById("formularios");
@@ -510,6 +554,40 @@ function init() {
     if (closing) obs.observe(closing);
   }
 }
+
+/* Videos de Facebook: fachada ligera; el iframe solo se pide al tocar. */
+function initReels() {
+  var facades = document.querySelectorAll(".reel-facade");
+  facades.forEach(function (f) {
+    var btn = f.querySelector(".reel-play");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var id = f.getAttribute("data-reel");
+      var href = encodeURIComponent("https://www.facebook.com/reel/" + id + "/");
+      var ifr = document.createElement("iframe");
+      ifr.src = "https://www.facebook.com/plugins/video.php?href=" + href + "&show_text=false&autoplay=true&width=320&height=568";
+      ifr.title = btn.getAttribute("aria-label");
+      ifr.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+      ifr.allowFullscreen = true;
+      ifr.loading = "lazy";
+      f.classList.add("is-playing");
+      f.replaceChild(ifr, btn);
+      ifr.focus();
+    });
+  });
+}
+
+/* Cabecera: sombra suave al desplazarse. */
+function initHeader() {
+  var h = document.querySelector(".site-header");
+  if (!h) return;
+  var onScroll = function () { h.classList.toggle("is-scrolled", window.scrollY > 8); };
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+}
+
+function initExtras() { initReels(); initHeader(); }
+if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", initExtras); } else { initExtras(); }
 
 if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", init);

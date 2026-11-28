@@ -6,18 +6,35 @@
   <title>NexIA — Clientes que llegan. Horas que regresan.</title>
   <meta name="description" content="NexIA ayuda a negocios de Zihuatanejo, La Unión y Lázaro Cárdenas a conseguir más clientes y a recuperar las horas que se pierden en lo repetitivo.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#a34a2e">
+  <link rel="canonical" href="https://www.nexia.ing/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NexIA">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://www.nexia.ing/">
+  <meta property="og:title" content="NexIA — Clientes que llegan. Horas que regresan.">
+  <meta property="og:description" content="Marketing con video y automatización con IA para negocios de la Costa Grande de Guerrero. Te responde Jhonatan, de NexIA.">
+  <meta property="og:image" content="https://www.nexia.ing/assets/img/hero-bahia-majahua.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1000">
+  <meta property="og:image:alt" content="La bahía de Majahua, Guerrero, desde el aire">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hero-bahia-majahua-800.jpg" imagesrcset="assets/img/hero-bahia-majahua-800.jpg 800w, assets/img/hero-bahia-majahua.jpg 1600w" imagesizes="(max-width: 719px) 100vw, 55vw">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"NexIA","url":"https://www.nexia.ing/","image":"https://www.nexia.ing/assets/img/hero-bahia-majahua.jpg","telephone":"+52 56 5814 1504","areaServed":["Zihuatanejo","La Unión","Lázaro Cárdenas","Troncones"],"description":"Marketing con video y automatización con IA para negocios de la Costa Grande de Guerrero.","founder":{"@type":"Person","name":"Jhonatan Jesús Martínez Brooks","jobTitle":"Ingeniero en Sistemas Computacionales"}}
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div id="fb-root"></div>
-  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v26.0"></script>
+  <a class="skip-link" href="#problemas" data-i18n="a11y.skip">Saltar al contenido</a>
   <div class="page-thread" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="#inicio" aria-label="NexIA — inicio">
-      <img id="logoImg" src="logo/nexia-logo-horizontal-color.svg" alt="NexIA" height="40">
+      <img id="logoImg" src="logo/nexia-logo-horizontal-color.svg" alt="NexIA" width="101" height="40">
     </a>
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#resultados" data-i18n="nav.changes">Lo que cambia</a>
@@ -48,12 +65,17 @@
       </figure>
       <div class="hero-rope" aria-hidden="true"><span class="rope-knot"></span></div>
       <div class="wrap hero-panel reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Marketing con video · Automatización con IA · Costa Grande</p>
         <h1 data-i18n="hero.title">Clientes que llegan. Horas que regresan.</h1>
         <p class="hero-sub" data-i18n="hero.sub">Tu negocio no necesita más publicaciones: necesita gente entrando por la puerta y menos horas perdidas en lo que se repite todos los días.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#caso" data-i18n="hero.cta">Cuéntanos tu caso</a>
-          <a class="hero-secondary" href="#como" data-i18n="hero.secondary">Ver cómo funciona</a>
+          <a class="hero-secondary" href="#resultados-reales" data-i18n="hero.secondary">Ver casos reales</a>
         </div>
+        <a class="hero-person" href="#sobre-mi">
+          <img src="assets/img/perfil-160.webp" alt="" width="48" height="48">
+          <span><strong>Jhonatan Martínez Brooks</strong> <span data-i18n="hero.person">Ingeniero en sistemas · contenido para hoteles de la costa desde 2015</span></span>
+        </a>
         <div class="hero-results">
           <article class="net-panel">
             <svg class="panel-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.2 4h13.6L20 9.5"/><path d="M4 9.5V20h16V9.5"/><path d="M9.5 20v-5.5h5V20"/></svg>
@@ -66,6 +88,21 @@
             <p data-i18n="hero.card2d">Lo repetitivo, atendido solo.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- PRUEBA: clientes reales y cifras ya publicadas en los casos. -->
+    <section class="proof-band" aria-label="Trabajo reciente">
+      <div class="wrap">
+        <p class="proof-band-label" data-i18n="band.label">Trabajo para hoteles de la costa</p>
+        <ul class="proof-clients">
+          <li>Majahua Palms</li><li>Tronco Bay Inn</li><li>Catalina Beach Resort</li>
+        </ul>
+        <dl class="proof-stats">
+          <div><dt data-i18n="band.s1t">haciendo contenido para negocios de la costa</dt><dd data-i18n="band.s1v">Desde 2015</dd></div>
+          <div><dt data-i18n="band.s2t">vistas orgánicas en 5 reels</dt><dd data-i18n="band.s2v">70 mil</dd></div>
+          <div><dt data-i18n="band.s3t">personas alcanzadas con menos de $1,000 MXN</dt><dd data-i18n="band.s3v">+18 mil</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -242,25 +279,61 @@
             <p class="case-note" data-i18n="proof.c1n">La foto que abre esta página es un fotograma de ese material. La página del hotel tiene 2,767 seguidores; las vistas por video están pendientes de confirmar.</p>
             <div class="case-proof">
               <h4 data-i18n="proof.c1proofTitle">Mira los videos</h4>
+              <p class="reel-consent" data-i18n="proof.consent">Los videos se cargan desde Facebook solo cuando tocas reproducir.</p>
               <div class="reel-grid">
                 <figure class="reel-embed">
-                  <div class="fb-post" data-href="https://www.facebook.com/reel/8885972708116981/"></div>
+                  <div class="reel-facade" data-reel="8885972708116981">
+                    <button type="button" class="reel-play" aria-label="01 Majahua Palms · Reel — reproducir (se carga desde Facebook)">
+                      <span class="reel-num">01</span>
+                      <span class="reel-knot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                      <span class="reel-brand">Majahua Palms · Reel</span>
+                    </button>
+                  </div>
+                  <a class="reel-link" href="https://www.facebook.com/reel/8885972708116981/" target="_blank" rel="noopener" data-i18n="proof.fbLink">Ver en Facebook</a>
                   <figcaption data-i18n="proof.c1r1">El alcance: el bungalow frente al mar, la promesa más descubrible.</figcaption>
                 </figure>
                 <figure class="reel-embed">
-                  <div class="fb-post" data-href="https://www.facebook.com/reel/23926673270267337/"></div>
+                  <div class="reel-facade" data-reel="23926673270267337">
+                    <button type="button" class="reel-play" aria-label="02 Majahua Palms · Reel — reproducir (se carga desde Facebook)">
+                      <span class="reel-num">02</span>
+                      <span class="reel-knot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                      <span class="reel-brand">Majahua Palms · Reel</span>
+                    </button>
+                  </div>
+                  <a class="reel-link" href="https://www.facebook.com/reel/23926673270267337/" target="_blank" rel="noopener" data-i18n="proof.fbLink">Ver en Facebook</a>
                   <figcaption data-i18n="proof.c1r2">El corazón: una huésped real y JJ preparando la sangría.</figcaption>
                 </figure>
                 <figure class="reel-embed">
-                  <div class="fb-post" data-href="https://www.facebook.com/reel/1694559187808752/"></div>
+                  <div class="reel-facade" data-reel="1694559187808752">
+                    <button type="button" class="reel-play" aria-label="03 Majahua Palms · Reel — reproducir (se carga desde Facebook)">
+                      <span class="reel-num">03</span>
+                      <span class="reel-knot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                      <span class="reel-brand">Majahua Palms · Reel</span>
+                    </button>
+                  </div>
+                  <a class="reel-link" href="https://www.facebook.com/reel/1694559187808752/" target="_blank" rel="noopener" data-i18n="proof.fbLink">Ver en Facebook</a>
                   <figcaption data-i18n="proof.c1r3">La prueba de pago: el creativo del anuncio de leads de marzo.</figcaption>
                 </figure>
                 <figure class="reel-embed">
-                  <div class="fb-post" data-href="https://www.facebook.com/reel/1306559353705034/"></div>
+                  <div class="reel-facade" data-reel="1306559353705034">
+                    <button type="button" class="reel-play" aria-label="04 Majahua Palms · Reel — reproducir (se carga desde Facebook)">
+                      <span class="reel-num">04</span>
+                      <span class="reel-knot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                      <span class="reel-brand">Majahua Palms · Reel</span>
+                    </button>
+                  </div>
+                  <a class="reel-link" href="https://www.facebook.com/reel/1306559353705034/" target="_blank" rel="noopener" data-i18n="proof.fbLink">Ver en Facebook</a>
                   <figcaption data-i18n="proof.c1r4">El cariño: la mayor proporción de «me encanta» del grupo.</figcaption>
                 </figure>
                 <figure class="reel-embed">
-                  <div class="fb-post" data-href="https://www.facebook.com/reel/1277537287050541/"></div>
+                  <div class="reel-facade" data-reel="1277537287050541">
+                    <button type="button" class="reel-play" aria-label="05 Majahua Palms · Reel — reproducir (se carga desde Facebook)">
+                      <span class="reel-num">05</span>
+                      <span class="reel-knot" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+                      <span class="reel-brand">Majahua Palms · Reel</span>
+                    </button>
+                  </div>
+                  <a class="reel-link" href="https://www.facebook.com/reel/1277537287050541/" target="_blank" rel="noopener" data-i18n="proof.fbLink">Ver en Facebook</a>
                   <figcaption data-i18n="proof.c1r5">La lección honesta: repetir la fórmula sin novedad agotó el alcance.</figcaption>
                 </figure>
               </div>
@@ -279,6 +352,10 @@
             <p class="case-note" data-i18n="proof.c3n">Las vistas por video están pendientes de confirmar.</p>
           </article>
         </div>
+        <figure class="placeholder quote-ph reveal">
+          <blockquote>[PENDIENTE — Brooks: testimonio real de un cliente, con nombre, cargo y permiso por escrito.]</blockquote>
+          <figcaption>[PENDIENTE — nombre · negocio]</figcaption>
+        </figure>
         <p class="section-note reveal" data-i18n="proof.note">Cada caso se publica con material y cifras verificadas. Los próximos se suman cuando estén listos.</p>
       </div>
     </section>
@@ -289,7 +366,7 @@
         <h2 class="section-title reveal" data-i18n="about.title">Quién te responde</h2>
         <div class="about-grid">
           <figure class="about-photo reveal">
-            <img src="assets/img/perfil-v2-1e-terracota-bordes.webp" alt="Jhonatan Jesús Martínez Brooks, fundador de NexIA Digital" width="1600" height="1600" loading="lazy">
+            <img src="assets/img/perfil-800.webp" srcset="assets/img/perfil-800.webp 800w, assets/img/perfil-v2-1e-terracota-bordes.webp 1600w" sizes="(max-width: 719px) 90vw, 400px" alt="Jhonatan Jesús Martínez Brooks, fundador de NexIA Digital" width="800" height="800" loading="lazy">
           </figure>
           <div class="about-copy reveal">
             <h3 data-i18n="about.name">Jhonatan Jesús Martínez Brooks</h3>
@@ -322,6 +399,18 @@
             <summary data-i18n="faq.q2">¿Necesito saber de tecnología?</summary>
             <p data-i18n="faq.a2">No: lo operamos nosotros.</p>
           </details>
+          <details class="reveal">
+            <summary data-i18n="faq.q3">¿Qué incluye la revisión gratuita?</summary>
+            <p class="placeholder">[PENDIENTE — Brooks: qué entregas en la revisión gratuita, en qué formato y en cuántos días.]</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.q4">¿Cuánto tarda un proyecto?</summary>
+            <p class="placeholder">[PENDIENTE — Brooks: plazos típicos reales por tipo de proyecto.]</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.q5">¿Desde cuánto cuesta?</summary>
+            <p class="placeholder">[PENDIENTE — Brooks: precio de partida o rango real, si quieres publicarlo.]</p>
+          </details>
         </div>
       </div>
     </section>
@@ -349,7 +438,7 @@
             </label>
             <label>
               <span data-i18n="forms.fContact">WhatsApp o correo</span>
-              <input type="tel" name="contacto" required inputmode="tel" autocomplete="tel" pattern="[0-9+()\- ]{7,20}" data-i18n-ph="forms.phContact" placeholder="755 000 0000">
+              <input type="text" name="contacto" required inputmode="email" autocomplete="email" data-i18n-ph="forms.phContact" placeholder="755 000 0000 o tu@correo.com">
             </label>
             <label>
               <span data-i18n="forms.fPain">¿Cuál es tu mayor problema?</span>

@@ -733,7 +733,7 @@ p, li, dd { text-wrap: pretty; }
 .proof-clients { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .proof-clients li { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.15rem, 4.2vw, 1.5rem); display: inline-flex; align-items: center; gap: 22px; }
 .proof-clients li + li::before { content: ""; width: 7px; height: 7px; background: var(--terracotta); transform: rotate(45deg); margin-left: -22px; margin-right: 0; position: relative; left: -8px; }
-.proof-stats { margin: 4px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; border-top: 1px solid rgba(233, 220, 197, 0.18); padding-top: 18px; }
+.proof-stats { margin: 4px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; border-top: 1px solid rgba(233, 220, 197, 0.18); padding-top: 18px; }
 .proof-stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
 .proof-stats dd { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: clamp(1.5rem, 6vw, 2.4rem); line-height: 1; color: var(--blanco); font-variant-numeric: tabular-nums lining-nums; }
 .proof-stats dt { font-size: 14px; line-height: 1.35; color: var(--arena); }
